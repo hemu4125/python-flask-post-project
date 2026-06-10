@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_Price,City
+1001,2025-01-05,Laptop,Electronics,2,50000,Hyderabad
+1002,2025-01-10,Mobile,Electronics,3,20000,Vijayawada
+1003,2025-01-15,Chair,Furniture,5,3000,Guntur
+1004,2025-02-02,Laptop,Electronics,1,50000,Hyderabad
+1005,2025-02-08,Table,Furniture,2,8000,Vijayawada
+1006,2025-02-20,Mobile,Electronics,4,20000,Guntur
+1007,2025-03-05,Chair,Furniture,6,3000,Hyderabad
+1008,2025-03-12,Laptop,Electronics,3,50000,Vijayawada
+1009,2025-03-18,Mobile,Electronics,2,20000,Guntur
+1010,2025-04-01,Table,Furniture,4,8000,Hyderabad
+1011,2025-04-15,Laptop,Electronics,2,50000,Vijayawada
+1012,2025-04-22,Chair,Furniture,3,3000,Guntur
+1013,2025-05-03,Mobile,Electronics,5,20000,Hyderabad
+1014,2025-05-14,Table,Furniture,3,8000,Vijayawada
+1015,2025-05-25,Laptop,Electronics,1,50000,Guntur

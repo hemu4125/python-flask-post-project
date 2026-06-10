@@ -1,0 +1,11 @@
+Customer_ID,Customer_Name,City,Sales
+101,Ravi,Hyderabad,1000
+102,Priya,Bangalore,2000
+103,Ram,Hyderabad,NULL
+104,Sita,Chennai,4000
+102,Priya,Bangalore,2000
+105,Kiran,NULL,3500
+106,Teja,Hyderabad,NULL
+107,Anu,Chennai,5000
+107,Anu,Chennai,5000
+108,Raj,Bangalore,4500
